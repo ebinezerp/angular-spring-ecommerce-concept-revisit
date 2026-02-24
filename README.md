@@ -29,7 +29,7 @@ ecommerce-codex/
     dev-log/
   infra/
     docker-compose.yml
-  Readme.md
+  README.md
 ```
 
 ## Day 1 Scope
@@ -79,8 +79,15 @@ cd apps/api-spring
 ## Documentation Plan
 
 - Architecture notes: `docs/architecture/`
+- Modular boundary checklist: `docs/architecture/modular-boundary-checklist.md`
 - Decisions (ADR): `docs/adr/`
 - Daily progress log: `docs/dev-log/day-01.md`
+
+## Architecture Guardrails
+
+- We are using package-level modular monolith boundaries inside the Spring Boot app.
+- PRs should follow `docs/architecture/modular-boundary-checklist.md`.
+- Later improvement (planned): add automated Spring Modulith verification tests to enforce module boundaries in CI.
 
 ## Roadmap (High Level)
 
